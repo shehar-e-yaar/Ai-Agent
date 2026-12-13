@@ -1,0 +1,673 @@
+{
+  "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+    "sha256": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+    "facts": [
+      {
+        "cue": "shared_meal_table",
+        "detail": "Several people sit around the same table with fruit, plates and groceries in front of them.",
+        "at_ms": 7532
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        4900,
+        10500
+      ]
+    ]
+  },
+  "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+    "sha256": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+    "facts": [
+      {
+        "cue": "solo_kitchen_counter",
+        "detail": "The cut alternates solo shots of a person with a mug and a person at the kitchen counter holding a green drink.",
+        "at_ms": 7532
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        4900,
+        10500
+      ]
+    ]
+  },
+  "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+    "sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "facts": [
+      {
+        "cue": "address_below_76",
+        "detail": "The Sambhajinagar address is printed below the top 76% of the storefront image."
+      }
+    ]
+  },
+  "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": {
+    "sha256": "97fc0040e019dde6053f5809e248de1be5fc3563eb7cf8f606527a2af0b54449",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "The preview uses a close crop of an ear and hand to draw attention to the clip-on fit."
+      }
+    ],
+    "test_idea": "Test a matched side close-up that keeps the blue Soundgear Clip visible during movement."
+  },
+  "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+    "sha256": "d871dc58520cee09a5db94284bd8bab01f98e8884a62142641932dc3b0bfca68",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "A presenter holds the earbud close to the camera so the product is the foreground subject."
+      }
+    ],
+    "test_idea": "Test an opening close-up of how the Soundgear Clip sits on the ear. Keep the existing fit claims, CTA, and offer."
+  },
+  "media/apple/android-trade-in-1059952120380116.jpg": {
+    "sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "facts": [
+      {
+        "cue": "dark_phone_hero",
+        "detail": "Front-and-back product render of a dark iPhone with three rear lenses and an Apple logo."
+      }
+    ]
+  },
+  "media/apple/iphone-trade-in-1446205074020714.jpg": {
+    "sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "facts": [
+      {
+        "cue": "silver_phone_hero",
+        "detail": "Front-and-back product render of a light silver iPhone with three rear lenses and an Apple logo."
+      }
+    ]
+  },
+  "media/att/bring-your-phone-video-1001434886017838.mp4": {
+    "sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "facts": [
+      {
+        "cue": "unpriced_same_phones",
+        "detail": "The blue card reads “Same phones. New plan.” without showing a price in this cut.",
+        "at_ms": 2255
+      },
+      {
+        "cue": "four_line_price",
+        "detail": "The end card reads “starting at $25 mo per line” and “for 4 lines” together.",
+        "at_ms": 9268
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        1700,
+        5400
+      ],
+      [
+        7200,
+        11600
+      ]
+    ]
+  },
+  "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+    "sha256": "10b79cc11851e39309cf8db67df3abeb926e9064dc9c4115307782921ade4d91",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "The image places the watch by itself over a large yellow tag with “Save $250” in the corner."
+      }
+    ],
+    "test_idea": "Test a clear hero still of one eligible Apple SKU with its existing pickup cue. Keep Target’s actual price and offer."
+  },
+  "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+    "sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "facts": [
+      {
+        "cue": "live_postal_booth",
+        "detail": "The physical Postal Service booth sign is above a presenter holding a purple “Send a free gift secretly” board.",
+        "at_ms": 1878
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        0,
+        6059
+      ]
+    ]
+  },
+  "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+    "sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "facts": [
+      {
+        "cue": "silent_secret_santa_graphic",
+        "detail": "The silent purple card reads “Send a free gift secretly to someone special” and “Search Cadbury Secret Santa” in the first second.",
+        "at_ms": 800
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        0,
+        10005
+      ]
+    ]
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+    "sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "facts": [
+      {
+        "cue": "single_oolong",
+        "detail": "One cocoa-topped Da Hong Pao milk tea with cap is the hero, with a separate tea ingredient inset."
+      }
+    ]
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+    "sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "facts": [
+      {
+        "cue": "two_matcha_drinks",
+        "detail": "Two matcha drinks are shown side by side, including a green-topped cup."
+      }
+    ]
+  },
+  "media/cursor/demo-first-review-1533986461599660.mp4": {
+    "sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "facts": [
+      {
+        "cue": "presenter_with_laptop",
+        "detail": "The presenter sits behind a visibly open laptop in the opening shot.",
+        "at_ms": 930
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        0,
+        3000
+      ]
+    ]
+  },
+  "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+    "sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "facts": [
+      {
+        "cue": "discussion_without_laptop",
+        "detail": "A green-sweater presenter appears in a seated discussion shot with the laptop outside the frame.",
+        "at_ms": 899
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        0,
+        2900
+      ]
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": {
+    "sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "facts": [
+      {
+        "cue": "case_colors",
+        "detail": "The gallery cover shows the Stack Leatherette case in several colorways."
+      }
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg": {
+    "sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "facts": [
+      {
+        "cue": "blue_case",
+        "detail": "The second card shows a close-up of a blue case and its camera opening."
+      }
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+    "sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "facts": [
+      {
+        "cue": "red_case_in_hand",
+        "detail": "A real hand holds the dark-red case, with its camera cutout clearly visible."
+      }
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg": {
+    "sha256": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+    "facts": [
+      {
+        "cue": "camera_bezel",
+        "detail": "A close-up shows the raised bezel around the camera lenses."
+      }
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg": {
+    "sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "facts": [
+      {
+        "cue": "camera_control",
+        "detail": "An exploded view labels layers of the camera control."
+      }
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg": {
+    "sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "facts": [
+      {
+        "cue": "dark_case_in_hand",
+        "detail": "A seated person holds a dark case at their side."
+      }
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg": {
+    "sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "facts": [
+      {
+        "cue": "case_accessories",
+        "detail": "The card shows several cases and accessories under “Do More With Stack.”"
+      }
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg": {
+    "sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "facts": [
+      {
+        "cue": "cases_on_table",
+        "detail": "Three case colors sit on a red table."
+      }
+    ]
+  },
+  "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+    "sha256": "83c6a6d2a9d4afcc1fc16e1727ed7c1b2d18167623720097c9c91e581af98d2f",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "A presenter holds the sandwich and iced drink with the on-screen text “trying Dunkin’s $6 Meal Deal.”"
+      }
+    ],
+    "test_idea": "Test a close-up showing a Starbucks pickup handoff with the existing order-ahead message. Keep the Starbucks offer and store audience."
+  },
+  "media/flipkart/apparel-first-order-2747340085716616.jpg": {
+    "sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "facts": [
+      {
+        "cue": "shared_apparel_still",
+        "detail": "The shared still shows a model in a black polo against a plain background."
+      }
+    ]
+  },
+  "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+    "sha256": "80d3f98ee75ce4d4fa4b71cf8deee248966c7fd0279ff36cbbb6a1424ac9dcde",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "The vehicle is shown open at the rear during a loading task with the headline “Clock in, fully charged.”"
+      }
+    ],
+    "test_idea": "Show the Kangoo E-Tech Electric being loaded on a small-business route. Keep the existing participating-dealer offer."
+  },
+  "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+    "sha256": "a2c0f2e9db3a343a229702acd63eec41c26b1064ea705d48218886d8cbf7944f",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "The still puts the orange Ranger in an outdoor use setting and makes “BOOK A 72HR TEST DRIVE” prominent."
+      }
+    ],
+    "test_idea": "Test one prominent participating-dealer booking cue for the existing Kangoo E-Tech test drive."
+  },
+  "media/github/automate-release-notes-1123269653856922.mp4": {
+    "sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "facts": [
+      {
+        "cue": "automation_trigger_dialog",
+        "detail": "The “New automation” dialog shows Trigger, Time of day and Day of week fields.",
+        "at_ms": 3225
+      },
+      {
+        "cue": "draft_highlights",
+        "detail": "The generated release-notes draft has a visible “Highlights” heading and entries.",
+        "at_ms": 10585
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        2700,
+        6200
+      ],
+      [
+        8700,
+        11600
+      ]
+    ]
+  },
+  "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
+    "sha256": "c2fac568b18be67d284b1f300305940ec01b44f6c8aca29526007bf164430411",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "Three mint drinks are arranged together from an angle that makes their different toppings visible."
+      }
+    ],
+    "test_idea": "Test a close, topping-first crop of the approved tiramisu drink. Hold flavor, number of cups, copy, and offer fixed."
+  },
+  "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+    "sha256": "f31d59750c2a81ecd72adf8eeb96e7d20540c0842b98a027084a6bec569dcfc7",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "A “You’re glowing” message is paired with a close-up of the illuminated HiLight feature."
+      }
+    ],
+    "test_idea": "Test a tight Fold8 screen shot with the actual Quick Share label and sharing action visible. Keep the feature and copy fixed."
+  },
+  "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+    "sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "facts": [
+      {
+        "cue": "train_rider_holding_bar",
+        "detail": "The rider in yellow holds up the bar inside the train in the opening, with her hand and face in frame.",
+        "at_ms": 961
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        0,
+        3100
+      ]
+    ]
+  },
+  "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+    "sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "facts": [
+      {
+        "cue": "salted_caramel_opening",
+        "detail": "In the first second, a close-up makes “Salted Caramel Creme” legible on the wrapper.",
+        "at_ms": 465
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        0,
+        3100
+      ]
+    ]
+  },
+  "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+    "sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "facts": [
+      {
+        "cue": "anchoring_headline",
+        "detail": "The still reads “Anchoring furniture keeps homes safer” above the presenter, with a child in the background."
+      }
+    ]
+  },
+  "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+    "sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "facts": [
+      {
+        "cue": "tilted_dresser",
+        "detail": "A tilted white dresser with several open drawers is shown beside the presenter."
+      }
+    ]
+  },
+  "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
+    "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "facts": [
+      {
+        "cue": "front_running_story",
+        "detail": "A runner facing the camera moves outdoors in a pink outfit while the 5K training caption is visible.",
+        "at_ms": 1000
+      },
+      {
+        "cue": "side_on_blue_clip",
+        "detail": "A side-on shot in motion makes the blue clip and its position on the runner’s open ear clear.",
+        "at_ms": 33627
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        400,
+        4400
+      ],
+      [
+        31700,
+        35800
+      ]
+    ]
+  },
+  "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+    "sha256": "a7f489037b04d0d37a31522f3389085f535b1490e7f547ff6242e343a4e43279",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "A Christmas tree and wrapped presents sit under “Chocolate Gifts Delivered to your Door.”"
+      }
+    ],
+    "test_idea": "Test showing the gift outcome early, then make the participating Secret Santa poster instruction visible. Keep the existing eligible claim terms."
+  },
+  "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+    "sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "facts": [
+      {
+        "cue": "group_chat_problem_first",
+        "detail": "“Still sorting shifts in the group chat?” appears over example shift-swap messages before the build prompt.",
+        "at_ms": 780
+      },
+      {
+        "cue": "populated_shift_schedule",
+        "detail": "The populated “This week” shift grid shows team members and assigned shifts.",
+        "at_ms": 7912
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        0,
+        5200
+      ],
+      [
+        6300,
+        11500
+      ]
+    ]
+  },
+  "media/meesho/first-order-offer-953573607005202.jpg": {
+    "sha256": "2145ea5529d66cbf3c6d379bce3a999bf2058770bc6fcc5f65af4a89907e27b4",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "The still shows a red-and-white outfit. The caption bundles free delivery with up to 35% off the first order, cash on delivery, and easy returns."
+      }
+    ],
+    "test_idea": "Test a single opening line about checking delivery to the shopper’s PIN code. Use the existing approved offer without adding a delivery incentive."
+  },
+  "media/meesho/returning-shopper-offer-1452758810354364.jpg": {
+    "sha256": "f21501e9763fb79e3b19fd88fe0ca703b52cf007172433f9d3d14953a656a36c",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "The still shows a cluster of purple and gold balloons. The caption bundles a starting price with COD and easy returns."
+      }
+    ],
+    "test_idea": "Test putting the existing first-order offer or PIN-code check in the first line. Keep the same welcome offer and fulfillment terms."
+  },
+  "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+    "sha256": "713748e3c48917125058f67d6c095d058d8f9be80f7a2190f2f5b30c7dacbbc5",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "The headline reads “Up to 40% off select styles” above shopping bags and a participating-store offer."
+      }
+    ],
+    "test_idea": "Test a prominent Air Monarch IV size-availability cue above the shoe still. Keep Nike’s existing offer and CTA."
+  },
+  "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+    "sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "facts": [
+      {
+        "cue": "white_monarch",
+        "detail": "The shoe has a white upper with a dark contrasting Swoosh outline."
+      }
+    ]
+  },
+  "media/nike/air-monarch-work-3422506447952881.jpg": {
+    "sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "facts": [
+      {
+        "cue": "black_monarch",
+        "detail": "The shoe, including the Swoosh and sole, is all black."
+      }
+    ]
+  },
+  "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+    "sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "facts": [
+      {
+        "cue": "finserv_pdf",
+        "detail": "The cover explicitly says “Platform Engineering for Financial Services.”"
+      }
+    ]
+  },
+  "media/postman/api-platform-guide-908447204974668.jpg": {
+    "sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "facts": [
+      {
+        "cue": "general_pdf",
+        "detail": "The visible guide cover says “API Platform Engineering” without a financial-services edition subtitle."
+      }
+    ]
+  },
+  "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
+    "sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "facts": [
+      {
+        "cue": "ownership_breakdown",
+        "detail": "The image reads “AI costs. Clearer ownership” and “See spend by team, project or key where available.”"
+      }
+    ]
+  },
+  "media/ramp/ai-spend-visibility-29895819873336825.jpg": {
+    "sha256": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53",
+    "facts": [
+      {
+        "cue": "provider_model_breakdown",
+        "detail": "The image reads “AI spend changed. Know why” and “Trace changes by provider and model.”"
+      }
+    ]
+  },
+  "media/renault/discover-kangoo-28046608111677272.jpg": {
+    "sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "facts": [
+      {
+        "cue": "kangoo_van",
+        "detail": "The white van’s title card reads “Renault Kangoo Van.”"
+      }
+    ]
+  },
+  "media/renault/kangoo-electric-test-drive-958576530566999.jpg": {
+    "sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "facts": [
+      {
+        "cue": "kangoo_e_tech_art",
+        "detail": "The lettering in the artwork reads “Renault Kangoo E-Tech Electric” above the side view of the van."
+      }
+    ]
+  },
+  "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+    "sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "facts": [
+      {
+        "cue": "samsung_presents",
+        "detail": "The cast appears on a couch under the “Samsung presents” title.",
+        "at_ms": 780
+      },
+      {
+        "cue": "quick_share_screen",
+        "detail": "An unfolded phone shows a file-sharing interaction under the visible “Quick Share” label.",
+        "at_ms": 9774
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        0,
+        5200
+      ],
+      [
+        7800,
+        12000
+      ]
+    ]
+  },
+  "media/square/merchant-payment-setup-1430259711995845.jpg": {
+    "sha256": "5ce51d7044dae70954f7043921ce3a854ea48aa4053c3a5a9d62b6a400413bdc",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "The artwork puts “Easy to set up. Ready to sell.” above a merchant-at-work scene."
+      }
+    ],
+    "test_idea": "Test a short first line telling merchants to complete one checkout on their assigned test-mode Payment Link."
+  },
+  "media/square/stored-card-invoice-workflow-1035355455972728.jpg": {
+    "sha256": "0c838cfe50bb1b91dac4d6ae4e04742eea47e40449b3be613cec1e03a90a22b6",
+    "facts": [
+      {
+        "cue": "peer_creative",
+        "detail": "The artwork reads “Switch to Square and get paid faster” above a merchant using a tablet."
+      }
+    ],
+    "test_idea": "Test showing the assigned Stripe checkout step in context. Keep the CTA and the test-mode destination."
+  },
+  "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+    "sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "facts": [
+      {
+        "cue": "order_ahead",
+        "detail": "“Order ahead in the app” appears above a phone held in hand.",
+        "at_ms": 3101
+      },
+      {
+        "cue": "working_pickup_selector",
+        "detail": "The dropdown under “Pick the time that works for you” opens to show multiple pickup times.",
+        "at_ms": 6503
+      },
+      {
+        "cue": "coffee_opening",
+        "detail": "“Coffee break? We’ve got you.” appears above a person holding out a drink.",
+        "at_ms": 1500
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        0,
+        3900
+      ],
+      [
+        0,
+        10005
+      ]
+    ]
+  },
+  "media/stripe/get-paid-without-code-956203527035969.mp4": {
+    "sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "facts": [
+      {
+        "cue": "purple_payment_links_title",
+        "detail": "The purple card reads “Start selling in minutes with payment links.”",
+        "at_ms": 21878
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        20700,
+        24500
+      ]
+    ]
+  },
+  "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+    "sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "facts": [
+      {
+        "cue": "payment_method_checkout",
+        "detail": "The example checkout displays a payment-method list, including card, WeChat, and Alipay.",
+        "at_ms": 23256
+      }
+    ],
+    "reviewed_windows_ms": [
+      [
+        21000,
+        25800
+      ]
+    ]
+  }
+}
