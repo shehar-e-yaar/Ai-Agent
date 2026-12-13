@@ -620,7 +620,7 @@ def opening_test(case, segments, inspector, cite):
     return None
 
 
-def solve_case(case: CaseEvidence, inspector):
+def solve_case(case: CaseEvidence, inspector, llm=None):
     request = case.request
     rules = compile_rules(request)
     groups = defaultdict(list)
@@ -783,6 +783,11 @@ def solve_case(case: CaseEvidence, inspector):
         "evidence_refs_json": [{"source_id": key, "detail": " ".join(details)} for key, details in refs.items()],
         "rationale": " ".join(rationale),
     }
+    model_calls = []
+    if llm:
+        summary, usage = llm.enrich(request, case, output)
+        output["rationale"] = summary + " " + output["rationale"]
+        model_calls.append(usage)
     trace = {
         "case_id": request.case_id, "as_of": request.as_of.isoformat(), "brief": case.brief_path,
         "candidates": trace_candidates, "comparison_ids": [c["comparison_id"] for c in comparisons if c["comparison_id"]],
@@ -791,6 +796,6 @@ def solve_case(case: CaseEvidence, inspector):
             f"{c.key[1]} {c.key[0]}: {c.structural_block}" for c in candidates.values()
             if c.structural_block and "creative still needs verification" in c.structural_block
         )],
-        "model_calls": [],
+        "model_calls": model_calls,
     }
     return output, trace
