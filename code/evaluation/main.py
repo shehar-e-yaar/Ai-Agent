@@ -412,16 +412,27 @@ def main():
     atomic_write(args.report, lambda handle: handle.write("\n".join(lines) + "\n"))
 
     model_calls = [call for trace in traces.values() for call in trace["model_calls"]]
-    if model_calls:
-        raise ValueError("Usage report currently supports the deterministic agent")
+    usage_groups = defaultdict(list)
+    for call in model_calls:
+        usage_groups[(call.get("provider", "unknown"), call.get("model", "unknown"))].append(call)
+    input_total = sum(call.get("input_tokens") or 0 for call in model_calls)
+    output_total = sum(call.get("output_tokens") or 0 for call in model_calls)
+    known_costs = [call["estimated_cost_usd"] for call in model_calls if call.get("estimated_cost_usd") is not None]
+    complete_cost = len(known_costs) == len(model_calls)
+    total_cost = sum(known_costs) if complete_cost else None
+    table = ["| Provider | Model | Calls | Input tokens | Output tokens |", "| --- | --- | ---: | ---: | ---: |"]
+    table.extend(f"| {provider} | {model} | {len(calls)} | {sum(c.get('input_tokens') or 0 for c in calls)} | {sum(c.get('output_tokens') or 0 for c in calls)} |"
+                 for (provider, model), calls in sorted(usage_groups.items()))
+    if not model_calls:
+        table.append("| — | — | 0 | 0 | 0 |")
+    cost_total_text = f"${total_cost:.6f}" if total_cost is not None else "unavailable; configure token rates"
+    cost_average_text = f"${total_cost / len(requests):.6f}" if total_cost is not None and requests else "unavailable; configure token rates"
     usage = (
         "# Token usage and cost\n\n"
-        f"The deterministic run processed {len(requests)} requests.\n\n"
-        "| Provider | Model | Calls | Input tokens | Output tokens |\n"
-        "| --- | --- | ---: | ---: | ---: |\n"
-        "| — | — | 0 | 0 | 0 |\n\n"
-        "Total tokens 0. Average tokens per request 0. Estimated total cost USD 0. "
-        "Estimated cost per request USD 0.\n"
+        f"The run processed {len(requests)} requests and made {len(model_calls)} model calls.\n\n"
+        + "\n".join(table) + "\n\n"
+        f"Total tokens {input_total + output_total}. Average tokens per request {(input_total + output_total) / len(requests) if requests else 0:.2f}. "
+        f"Estimated total cost USD {cost_total_text}. Estimated cost per request USD {cost_average_text}.\n"
     )
     atomic_write(args.usage, lambda handle: handle.write(usage))
     print(f"Reviewed {len(results)} cases. {totals}")
