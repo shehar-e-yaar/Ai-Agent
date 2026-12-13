@@ -9,6 +9,7 @@ import tempfile
 
 from creative import CreativeInspector
 from evidence import EvidenceStore, read_requests
+from llm import OpenAINarrator
 from planner import solve_case
 
 
@@ -18,14 +19,14 @@ OUTPUT_COLUMNS = (
 )
 
 
-def run(dataset, requests_file):
+def run(dataset, requests_file, llm=None):
     """Return plans and retrieval traces in the original request order."""
     requests = read_requests(requests_file)
     plans, traces = [], []
     with closing(EvidenceStore(dataset)) as store:
         inspector = CreativeInspector(store.dataset)
         for request in requests:
-            plan, trace = solve_case(store.retrieve(request), inspector)
+            plan, trace = solve_case(store.retrieve(request), inspector, llm)
             plans.append(plan)
             traces.append(trace)
     return plans, traces
@@ -75,8 +76,11 @@ def main():
     parser.add_argument("--requests", type=Path)
     parser.add_argument("--output", type=Path, default=Path("output.csv"))
     parser.add_argument("--traces", type=Path)
+    parser.add_argument("--llm", action="store_true", help="Use OpenAI to write a grounded natural-language summary for each request.")
+    parser.add_argument("--model", help="OpenAI model name; defaults to OPENAI_MODEL.")
     args = parser.parse_args()
-    plans, traces = run(args.dataset, args.requests or args.dataset / "marketing_requests.csv")
+    narrator = OpenAINarrator(args.model) if args.llm else None
+    plans, traces = run(args.dataset, args.requests or args.dataset / "marketing_requests.csv", narrator)
     write_csv(args.output, plans)
     if args.traces:
         write_traces(args.traces, traces)
